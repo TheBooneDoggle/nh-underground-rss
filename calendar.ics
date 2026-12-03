@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Noir Nachtmarkt
 DTSTART;TZID=America/New_York:20261206T160000
 DTEND;TZID=America/New_York:20261206T200000
-DTSTAMP:20261202T010017Z
+DTSTAMP:20261203T060512Z
 UID:noir-nachtmarkt@newhampshireunderground.org
 DESCRIPTION:Dark Holiday Arts Market
 END:VEVENT
@@ -14,7 +14,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Horror & Chill
 DTSTART;TZID=America/New_York:20261213T150000
 DTEND;TZID=America/New_York:20261213T190000
-DTSTAMP:20261202T010017Z
+DTSTAMP:20261203T060512Z
 UID:holiday-horror-chill@newhampshireunderground.org
 DESCRIPTION:Double Feature Holiday Horror Movie Night
 END:VEVENT
