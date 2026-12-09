@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Horror & Chill
 DTSTART;TZID=America/New_York:20261213T150000
 DTEND;TZID=America/New_York:20261213T190000
-DTSTAMP:20261208T173409Z
+DTSTAMP:20261209T195237Z
 UID:holiday-horror-chill@newhampshireunderground.org
 DESCRIPTION:Double Feature Holiday Horror Movie Night
 END:VEVENT
