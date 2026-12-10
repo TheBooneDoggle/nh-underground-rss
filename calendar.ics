@@ -6,8 +6,17 @@ BEGIN:VEVENT
 SUMMARY:Holiday Horror & Chill
 DTSTART;TZID=America/New_York:20261213T150000
 DTEND;TZID=America/New_York:20261213T190000
-DTSTAMP:20261209T195237Z
+DTSTAMP:20261210T215235Z
 UID:holiday-horror-chill@newhampshireunderground.org
 DESCRIPTION:Double Feature Holiday Horror Movie Night
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BAD BRGR 2026 MIX TAPE
+DTSTART;TZID=America/New_York:20261219T193000
+DTEND;TZID=America/New_York:20261219T233000
+DTSTAMP:20261210T215235Z
+UID:bad-brgr-2026-mix-tape@newhampshireunderground.org
+DESCRIPTION:The Turbo Cats\, 6 Minds Combined\, Trip Da Menace\, Scotty Sa
+ ints & The True Believers\, Dent
 END:VEVENT
 END:VCALENDAR
